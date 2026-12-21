@@ -1,0 +1,26 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Environment secrets
+.env
+.env.*
+
+# Testing cache
+.pytest_cache/
+
+# Original challenge datasets
+data/*.csv
+data/*.jsonl
+
+# Generated databases and outputs
+output/*
+!output/.gitkeep
+
+# IDE
+.vscode/
+
+# Local files
+.DS_Store
