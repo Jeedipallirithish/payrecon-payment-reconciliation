@@ -228,8 +228,7 @@ The Streamlit dashboard and key API endpoints were manually tested during develo
 │   ├── README.md
 │   └── webhook_emitter.py
 │
-├── output/
-│   └── exceptions.csv
+├── output/              # Generated locally; excluded from Git
 │
 ├── scripts/
 │
