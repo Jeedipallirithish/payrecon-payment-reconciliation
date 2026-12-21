@@ -1,13 +1,14 @@
 
+
 import streamlit as st
 import pandas as pd
 import requests
-
+import os
 # --------------------------------------------------
 # CONFIGURATION
 # --------------------------------------------------
 
-API_URL = "http://127.0.0.1:8080"
+API_URL = os.getenv("API_URL", "http://127.0.0.1:8080").rstrip("/")
 
 st.set_page_config(
     page_title="PayRecon | Payment Intelligence",
